@@ -1,0 +1,350 @@
+{
+  "reference_size": [
+    960,
+    540
+  ],
+  "automatic_rope_count": 4,
+  "visible_internal_rope_count": 7,
+  "lane_count": 8,
+  "common_sort_x_reference_px": 600,
+  "ropes_bottom_to_top": [
+    {
+      "id": "R1",
+      "lane_boundary_index": 1,
+      "a": 0.03489784896373749,
+      "b": 370.5685577392578,
+      "provenance": "existing detector accepted",
+      "coverage": 0.645
+    },
+    {
+      "id": "R2",
+      "lane_boundary_index": 2,
+      "a": 0.02992839179933071,
+      "b": 323.09295654296875,
+      "provenance": "existing detector accepted",
+      "coverage": 0.53
+    },
+    {
+      "id": "R3",
+      "lane_boundary_index": 3,
+      "a": 0.024096695706248283,
+      "b": 286.56727600097656,
+      "provenance": "existing detector accepted",
+      "coverage": 0.415
+    },
+    {
+      "id": "R4",
+      "lane_boundary_index": 4,
+      "a": 0.018671372905373573,
+      "b": 256.4078674316406,
+      "provenance": "existing detector accepted",
+      "coverage": 0.3375
+    },
+    {
+      "id": "R5",
+      "lane_boundary_index": 5,
+      "a": 0.016666666666666666,
+      "b": 229.66666666666666,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels",
+      "manual_points": [
+        [
+          380,
+          236
+        ],
+        [
+          740,
+          242
+        ]
+      ]
+    },
+    {
+      "id": "R6",
+      "lane_boundary_index": 6,
+      "a": 0.013888888888888888,
+      "b": 208.72222222222223,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels",
+      "manual_points": [
+        [
+          380,
+          214
+        ],
+        [
+          740,
+          219
+        ]
+      ]
+    },
+    {
+      "id": "R7",
+      "lane_boundary_index": 7,
+      "a": 0.011111111111111112,
+      "b": 189.77777777777777,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels",
+      "manual_points": [
+        [
+          380,
+          194
+        ],
+        [
+          740,
+          198
+        ]
+      ]
+    }
+  ],
+  "one_time_correction_used": true,
+  "correction_reviewer": "agent visual geometry; human audit still advised",
+  "walls": {
+    "left": [
+      [
+        335,
+        171
+      ],
+      [
+        30,
+        417
+      ]
+    ],
+    "right": [
+      [
+        761,
+        171
+      ],
+      [
+        900,
+        445
+      ]
+    ]
+  },
+  "outer_edges": "B0/B8 inferred/extrapolated by homography; near edge partially occluded; do not call these detected ropes",
+  "H_original_reference_to_pool": [
+    [
+      0.23505870286585398,
+      0.2914345441543511,
+      -128.57996970145453
+    ],
+    [
+      0.005544202649693144,
+      -0.12803198128483032,
+      55.01591487839932
+    ],
+    [
+      0.00045731823350754226,
+      0.017732986466571413,
+      1.0
+    ]
+  ],
+  "H_pool_to_original_reference": [
+    [
+      4.029742372641286,
+      9.389617783297071,
+      1.5657394723079539
+    ],
+    [
+      -0.0716234951109188,
+      -1.0729904414109517,
+      49.82220395872681
+    ],
+    [
+      -0.0005727761938563381,
+      0.01473328155833247,
+      0.11578749025552783
+    ]
+  ],
+  "canonical_longitudinal_length_m": 22.86,
+  "canonical_transverse_units": "lane index; exact metric lane width unknown",
+  "fit_correspondences": [
+    {
+      "rope": "R1",
+      "image": [
+        83.93573584048706,
+        373.4977343712793
+      ],
+      "canonical": [
+        0,
+        1
+      ]
+    },
+    {
+      "rope": "R1",
+      "image": [
+        877.7809126267844,
+        401.201223451359
+      ],
+      "canonical": [
+        22.86,
+        1
+      ]
+    },
+    {
+      "rope": "R4",
+      "image": [
+        223.92440143416147,
+        260.58884343343044
+      ],
+      "canonical": [
+        0,
+        4
+      ]
+    },
+    {
+      "rope": "R4",
+      "image": [
+        812.018769352457,
+        271.56937268038286
+      ],
+      "canonical": [
+        22.86,
+        4
+      ]
+    }
+  ],
+  "fit_inlier_fraction": 1.0,
+  "held_out_rope_line_checks": [
+    {
+      "rope": "R2",
+      "x": 380,
+      "observed_y": 334.4657454267144,
+      "predicted_y": 335.020400039939,
+      "perpendicular_error_reference_px": 0.5544323909845013,
+      "provenance": "existing detector accepted"
+    },
+    {
+      "rope": "R2",
+      "x": 740,
+      "observed_y": 345.2399664744735,
+      "predicted_y": 345.2140678062167,
+      "perpendicular_error_reference_px": 0.025888291961453827,
+      "provenance": "existing detector accepted"
+    },
+    {
+      "rope": "R3",
+      "x": 380,
+      "observed_y": 295.7240203693509,
+      "predicted_y": 295.7627924714252,
+      "perpendicular_error_reference_px": 0.038761831557612925,
+      "provenance": "existing detector accepted"
+    },
+    {
+      "rope": "R3",
+      "x": 740,
+      "observed_y": 304.3988308236003,
+      "predicted_y": 304.05061162652095,
+      "perpendicular_error_reference_px": 0.3481269557284871,
+      "provenance": "existing detector accepted"
+    },
+    {
+      "rope": "R5",
+      "x": 380,
+      "observed_y": 236.0,
+      "predicted_y": 236.52301449961638,
+      "perpendicular_error_reference_px": 0.5229554110771886,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    },
+    {
+      "rope": "R5",
+      "x": 740,
+      "observed_y": 242.0,
+      "predicted_y": 241.93490576284398,
+      "perpendicular_error_reference_px": 0.0650868830130902,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    },
+    {
+      "rope": "R6",
+      "x": 380,
+      "observed_y": 214.0,
+      "predicted_y": 213.6247393992224,
+      "perpendicular_error_reference_px": 0.3752338314462902,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    },
+    {
+      "rope": "R6",
+      "x": 740,
+      "observed_y": 219.0,
+      "predicted_y": 217.9249825386466,
+      "perpendicular_error_reference_px": 1.0749407746494626,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    },
+    {
+      "rope": "R7",
+      "x": 380,
+      "observed_y": 194.0,
+      "predicted_y": 193.94703976111998,
+      "perpendicular_error_reference_px": 0.05295795294015665,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    },
+    {
+      "rope": "R7",
+      "x": 740,
+      "observed_y": 198.0,
+      "predicted_y": 197.29198483605867,
+      "perpendicular_error_reference_px": 0.7079846036545842,
+      "provenance": "one-time agent visual correction; approximate +/-2 reference pixels"
+    }
+  ],
+  "held_out_line_error_mean_native_px": 0.7532737854025655,
+  "held_out_line_error_max_native_px": 2.149881549298925,
+  "geometry_valid_for_lane_roi": true,
+  "metric_valid": false,
+  "metric_invalid_reason": "Exact venue lane width and independent physical calibration validation unavailable; geometry-only use.",
+  "lane4_boundary_ropes": [
+    "R3",
+    "R4"
+  ],
+  "lane4_polygon_reference": [
+    [
+      185.85591687686693,
+      291.2932617743241
+    ],
+    [
+      829.5422295321222,
+      306.11202775181624
+    ],
+    [
+      812.0187818542411,
+      271.5693661381524
+    ],
+    [
+      223.92440795898446,
+      260.58883666992193
+    ]
+  ],
+  "lane4_observed_polygon_reference": [
+    [
+      186.15383994635124,
+      291.05296843671346
+    ],
+    [
+      829.7705053616155,
+      306.5620033746953
+    ],
+    [
+      812.018769352457,
+      271.56937268038286
+    ],
+    [
+      223.92440143416147,
+      260.58884343343044
+    ]
+  ],
+  "lane4_polygon_normalized": [
+    [
+      0.19359991341340305,
+      0.5394319662487483
+    ],
+    [
+      0.8641064890959606,
+      0.5668741254663264
+    ],
+    [
+      0.8458528977648344,
+      0.5029062335891712
+    ],
+    [
+      0.23325459162394216,
+      0.4825719197591147
+    ]
+  ],
+  "vertical_padding_fraction_each_side": 0.25,
+  "pose_on_overhead": false
+}

@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.venv-*/
+venv/
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+data/**/raw/
+data/**/archives/
+*.part
+*.aria2
+outputs/reproduction*/
+outputs/fresh_video_reproduction*/
+*.log
+# Deliberately retain the six packaged final/demo videos and tiny frozen examples.
