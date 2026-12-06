@@ -26,7 +26,6 @@ Tracking and trajectory are the strongest demonstrated components; approximate s
 - `outputs/final/`: dashboard source and Session 1 video.
 - `outputs/product_demo/sessions/`: three prepared session datasets and remaining videos.
 - `tests/`: numerical regression tests.
-- `supporting_materials/`: [final presentation](supporting_materials/final_presentation.pptx); final report pending.
 
 ## Setup
 Demo viewing needs only Python 3; all required media/data are included. Numerical source was checked with Python 3.13:
@@ -71,6 +70,3 @@ The dashboard uses precomputed outputs; raw research videos/annotation archives 
 
 ## AI Usage
 See [AI_USE.md](AI_USE.md) for AI assistance, including directly incorporated code and documentation.
-
-## Attribution
-See [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for libraries, models and footage credit. Submission checklist: [SUBMISSION_MANIFEST.md](SUBMISSION_MANIFEST.md).
